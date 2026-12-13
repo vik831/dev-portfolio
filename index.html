@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f7fb">
+  <meta name="description" content="Portfólio de Victor Gabriel, estudante de Ciência da Computação e desenvolvedor em formação.">
+  <meta property="og:title" content="Victor Gabriel — Desenvolvedor em formação">
+  <meta property="og:description" content="Projetos de estudo e desenvolvimento web com foco em experiências digitais claras e responsivas.">
+  <meta property="og:type" content="website">
+  <title>Victor Gabriel — Desenvolvedor em formação</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="config.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+  <header class="header" id="topo">
+    <a href="#topo" class="brand" aria-label="Início"><span class="brand-mark">v.</span><span id="brandName">Victor Gabriel</span></a>
+    <button class="menu-toggle" aria-expanded="false" aria-controls="siteNav" aria-label="Abrir menu"><span></span><span></span></button>
+    <nav id="siteNav" aria-label="Navegação principal">
+      <a href="#sobre">Sobre</a><a href="#habilidades">Habilidades</a><a href="#projetos">Projetos</a><a href="#contato">Contato</a>
+      <a class="nav-link" id="navGithub" href="https://github.com/vik831" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main id="conteudo">
+    <section class="hero wrap">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="availability-dot"></span> <span id="heroRole">Estudante de Ciência da Computação · Desenvolvedor em formação</span></p>
+        <h1>Olá, eu sou<br><em id="heroName">Victor Gabriel.</em></h1>
+        <p class="hero-description" id="heroSummary">Estudo computação e desenvolvo projetos para transformar ideias em experiências digitais claras, úteis e responsivas.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projetos">Explorar projetos <span aria-hidden="true">↓</span></a>
+          <a class="button button-quiet" id="heroLinkedin" href="https://www.linkedin.com/in/victor-gabriel-36b4a7254" target="_blank" rel="noopener noreferrer">Conectar no LinkedIn <span aria-hidden="true">↗</span></a>
+        </div>
+        <p class="hero-footnote"><span class="mono">01 / 03</span> Construindo repertório, um projeto por vez.</p>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
+        <div class="art-card"><div class="art-card-head"><span></span><span></span><span></span><b>portfolio.js</b></div><div class="art-code"><p><i>const</i> foco = <em>"resolver"</em>;</p><p><i>const</i> processo = [</p><p class="indent"><em>"estudar"</em>,</p><p class="indent"><em>"construir"</em>,</p><p class="indent"><em>"melhorar"</em></p><p>];</p><p class="code-end">↳ <strong>em andamento</strong></p></div></div>
+        <span class="art-stamp">FEITO COM<br>CURIOSIDADE</span>
+      </div>
+      <a class="scroll-cue" href="#sobre" aria-label="Rolar para a seção sobre"><span></span> Role para conhecer</a>
+    </section>
+
+    <section class="about section" id="sobre">
+      <div class="wrap about-grid">
+        <div><p class="eyebrow section-eyebrow"><span class="mono">01</span> Sobre mim</p><h2>Curioso por natureza.<br><em>Construtor por prática.</em></h2></div>
+        <div class="about-copy"><p>Sou estudante de Ciência da Computação e estou no início da minha trajetória profissional. Tenho interesse em desenvolvimento web e em aprender como a tecnologia pode resolver necessidades do dia a dia.</p><p>Gosto de decompor problemas, experimentar soluções e evoluir cada projeto com atenção a conteúdo, acessibilidade e experiência em diferentes telas.</p><div class="about-facts"><div><span class="mono">01</span><b>Formação</b><small>Ciência da Computação · em andamento</small></div><div><span class="mono">02</span><b>Foco atual</b><small>Projetos web e fundamentos de programação</small></div></div></div>
+      </div>
+    </section>
+
+    <section class="skills section wrap" id="habilidades">
+      <div class="section-top"><div><p class="eyebrow section-eyebrow"><span class="mono">02</span> Ferramentas & estudos</p><h2>Base sólida,<br><em>sempre em evolução.</em></h2></div><p>Conhecimentos de estudo e prática acadêmica. Esta lista pode ser ajustada no arquivo de configuração conforme sua experiência evolui.</p></div>
+      <div class="skill-groups" id="skillGroups"></div>
+    </section>
+
+    <section class="projects section" id="projetos">
+      <div class="wrap">
+        <div class="section-top"><div><p class="eyebrow section-eyebrow"><span class="mono">03</span> Projetos em destaque</p><h2>Aprender fazendo.<br><em>Mostrar o processo.</em></h2></div><p>Projetos demonstrativos e de estudo, identificados pelo seu contexto. As marcas fictícias não representam clientes.</p></div>
+        <div class="project-grid" id="projectGrid"></div>
+        <p class="project-footnote"><span class="mono">*</span> Demonstrações visuais para projetos fictícios; não representam trabalhos contratados ou resultados de clientes.</p>
+      </div>
+    </section>
+
+    <section class="contact section" id="contato">
+      <div class="wrap contact-box"><div><p class="eyebrow"><span class="mono">04 / CONTATO</span></p><h2>Vamos trocar<br><em>uma ideia?</em></h2><p>Estou aberto a conversas sobre projetos, aprendizado e oportunidades de colaboração.</p></div><div class="contact-links" id="contactLinks"></div></div>
+    </section>
+  </main>
+
+  <footer class="footer wrap"><a href="#topo" class="brand"><span class="brand-mark">v.</span><span id="footerName">Victor Gabriel</span></a><p>Um projeto de estudo feito com cuidado · <span id="year"></span></p><a href="#topo" class="back-top">Voltar ao topo ↑</a></footer>
+  <noscript><p class="noscript">Ative JavaScript para carregar as informações personalizadas do portfólio.</p></noscript>
+</body>
+</html>
