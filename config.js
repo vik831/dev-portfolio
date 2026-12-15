@@ -32,8 +32,8 @@ window.PORTFOLIO_CONFIG = {
       kind: "Projeto demonstrativo",
       description: "Experiência web para uma barbearia fictícia, com serviços, profissionais, galeria e agendamento configurável.",
       tags: ["HTML", "CSS", "JavaScript"],
-      demo: "../dom-barber/index.html",
-      repository: "",
+      demo: "https://vik831.github.io/dom-barber/",
+      repository: "https://github.com/vik831/dom-barber",
       icon: "01",
       note: "Marca, equipe e depoimento são fictícios."
     },
@@ -42,8 +42,8 @@ window.PORTFOLIO_CONFIG = {
       kind: "Projeto demonstrativo",
       description: "Site de restaurante fictício com cardápio categorizado, sacola local e resumo de pedido configurável.",
       tags: ["HTML", "CSS", "JavaScript"],
-      demo: "../sabore-restaurant/index.html",
-      repository: "",
+      demo: "https://vik831.github.io/sabore-restaurant/",
+      repository: "https://github.com/vik831/sabore-restaurant",
       icon: "02",
       note: "Cardápio e valores são ilustrativos; não há pagamento."
     },
@@ -52,10 +52,10 @@ window.PORTFOLIO_CONFIG = {
       kind: "Portfólio pessoal",
       description: "Página responsiva que apresenta estudos, ferramentas e projetos com conteúdo editável por configuração.",
       tags: ["HTML", "CSS", "JavaScript"],
-      demo: "index.html",
-      repository: "",
+      demo: "https://vik831.github.io/dev-portfolio/",
+      repository: "https://github.com/vik831/dev-portfolio",
       icon: "03",
-      note: "Atualize os links de demonstração ao publicar os sites."
+      note: "Portfólio pessoal com conteúdo configurável."
     }
   ]
 };
